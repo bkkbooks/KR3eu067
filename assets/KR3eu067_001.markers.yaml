@@ -2670,6 +2670,7 @@ markers:
   - {type: punctuation, offset: 6926, content: 。, id: KR3eu067_jc_001-bkkpn1278}
   - {type: 'tls:seg', offset: 6926, content: '', id: KR3eu067_jc_001-d2.d22.p2s10}
   - {type: punctuation, offset: 6927, content: (, id: KR3eu067_jc_001-bkkpn1279}
+  - {type: voice, offset: 6927, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 6929, content: ), id: KR3eu067_jc_001-bkkpn1280}
   - {type: punctuation, offset: 6932, content: 。, id: KR3eu067_jc_001-bkkpn1281}
   - {type: 'tls:seg', offset: 6932, content: '', id: KR3eu067_jc_001-d2.d22.p2s11}
@@ -4070,6 +4071,7 @@ markers:
   - {type: punctuation, offset: 10621, content: 。, id: KR3eu067_jc_001-bkkpn1943}
   - {type: 'tls:seg', offset: 10621, content: '', id: KR3eu067_jc_001-d2.d34.p2s27}
   - {type: punctuation, offset: 10628, content: (, id: KR3eu067_jc_001-bkkpn1944}
+  - {type: voice, offset: 10628, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 10629, content: ), id: KR3eu067_jc_001-bkkpn1945}
   - {type: punctuation, offset: 10629, content: 。, id: KR3eu067_jc_001-bkkpn1946}
   - {type: 'tls:seg', offset: 10629, content: '', id: KR3eu067_jc_001-d2.d34.p2s28}
@@ -4766,6 +4768,7 @@ markers:
   - {type: xml-element, offset: 12631, content: '', id: KR3eu067_jc_001-d2.d42p2, name: p, role: open, attrs: {'xml:id': KR3eu067_jc_001-d2.d42p2}}
   - {type: 'tls:seg', offset: 12631, content: '', id: KR3eu067_jc_001-d2.d42.p2s1}
   - {type: punctuation, offset: 12634, content: (, id: KR3eu067_jc_001-bkkpn2273}
+  - {type: voice, offset: 12634, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 12635, content: ), id: KR3eu067_jc_001-bkkpn2274}
   - {type: punctuation, offset: 12643, content: 。, id: KR3eu067_jc_001-bkkpn2275}
   - {type: 'tls:seg', offset: 12643, content: '', id: KR3eu067_jc_001-d2.d42.p2s2}
@@ -5111,4 +5114,4 @@ markers:
   - {type: punctuation, offset: 13603, content: 。, id: KR3eu067_jc_001-bkkpn2438}
   - {type: xml-element, offset: 13603, content: '', id: KR3eu067_jc_001-d2.d45p2_end, name: p, role: close, attrs: {'xml:id': KR3eu067_jc_001-d2.d45p2}}
   back: []
-hash: sha256:6f30196bcd96b08946ab2908f4d3d0e926cf12d6f928cd624eea763eb959c280
+hash: sha256:8fd9862899710f1b365370619d605b774921e3c139b96449a9e779237685f4e3
